@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fallback_Rep_Username__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <description>Gets meetings and call backs when the Lead has no personal owner.</description>
+    <label>Fallback Rep Username</label>
+    <length>80</length>
+    <type>Text</type>
+</CustomField>

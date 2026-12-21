@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Qualification_Notes__c</fullName>
+    <description>What the visitor needs and which scoring rules matched.</description>
+    <label>Qualification Notes</label>
+    <length>5000</length>
+    <visibleLines>5</visibleLines>
+    <required>false</required>
+    <type>LongTextArea</type>
+</CustomField>

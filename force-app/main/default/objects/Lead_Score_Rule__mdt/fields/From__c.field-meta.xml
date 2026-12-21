@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>From__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <description>Included. Empty means no lower limit. For Decision maker use 1.</description>
+    <label>From</label>
+    <precision>18</precision>
+    <scale>2</scale>
+    <type>Number</type>
+</CustomField>
